@@ -11,7 +11,7 @@ import sys; sys.path.insert(0, __file__.rsplit("/", 2)[0]); from paths import *
 import json,subprocess,numpy as np
 import doors2 as X, doors as D
 from sentence_transformers import SentenceTransformer
-BIN=REPO+"/lean/.lake/build/bin/association"
+BIN=DEEP+"/lean/.lake/build/bin/association"
 V=sorted(w for w in D.U if len(w)>2)
 m=SentenceTransformer("sentence-transformers/all-mpnet-base-v2",device="cpu")
 E=m.encode(V,normalize_embeddings=True,batch_size=128)

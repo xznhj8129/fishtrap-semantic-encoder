@@ -10,9 +10,9 @@ frogmane, 2026. DOI: [10.5281/zenodo.25857413](https://doi.org/10.5281/zenodo.25
 
 A word is a projection of what it stands for. The same thing has another word in every language, and none of these words says what the thing is. Fishtrap is an encoder that looks for the part that stays when the words change. A frozen embedding model gives a sentence or a photo a point, and a small sparse autoencoder cuts this point into at most eight of 2,048 units. Nobody gives the units a name. They were trained on everyday sentences in six languages, and nobody said which sentences are translations of each other.
 
-One unit holds *not yet*: an unmarried speaker in German, unripe apples in Russian, and a decision that is still open in Mandarin. A second model, which got only sentences of a unit in two languages, found the same unit again for 72% of about 1,760 units. For units in random directions it was 12%. In a second encoder, units that were trained on sentences only also answer to photos: the unit of *A horse passed my house* finds photos of horses. But 128 of 752 units answer to none of 2,000 photos. *Not yet* is one of them, and many others are about somebody who wants, asks, worries or waits. So a part of what the encoder finds can be seen in the world, and another part seems to lie in the observer.
+One unit holds *not yet*: an unmarried speaker in German, unripe apples in Russian, and a decision that is still open in Mandarin. A second model, which got only sentences of a unit in two languages, found the same unit again for 72% of about 1,760 units. For units in random directions it was 12%. In a second encoder, units that were trained on sentences only also answer to photos: the unit of *A horse passed my house* finds photos of horses. Of 752 units, 624 answer to at least one of 2,000 photos. The other 128 answer to none. *Not yet* is one of them, and many others are about somebody who wants, asks, worries or waits. So a part of what the encoder finds can be seen in the world, and another part seems to lie in the observer.
 
-The units of a sentence are a set. Sentences can be compared and subtracted, and a symbolic memory can recall a story that was told in Russian or Mandarin from a sentence in English. The method is known, and most of the structure is already in the embedding models. The contribution is the measurement with controls, the comparison of what languages and photos share, the use of the units as sets, and a record that includes what failed.
+The units of a sentence are a set. Sentences can be compared and subtracted, and a symbolic memory can recall a story that was told in Russian or Mandarin from a sentence in English. The method is known. Most of the structure is already in the embedding models, and the units turn it into something that can be listed, counted and compared. The contribution is the measurement with controls, the comparison of what languages and photos share, the use of the units as sets, and a record that includes what failed.
 
 **Keywords:** sparse autoencoders, sentence embeddings, multilingual representations, multimodal representations, interpretability, ontology, schema matching, associative memory
 
@@ -154,7 +154,7 @@ To test this without our own judgement, a second model [20] compared the boxes. 
 Three things follow:
 
 1. A box is usually about the same thing in different languages. This is far above random directions.
-2. Most of this is already in the embedding model. Without boxes, the point alone finds the translation in 96 to 97%. Training the boxes adds 5 points for the judge and 9 points for the translation.
+2. Most of this is already in the embedding model. Without boxes, the point alone finds the translation in 96 to 97%. A set of at most 8 box numbers still finds it in 81 to 82%. Training the boxes adds 5 points for the judge and 9 points for the translation.
 3. It is not a proof that a box contains sentences of all six languages. That is so for 86% of the trained boxes, and for 100% of the boxes in random directions.
 
 Boxes that were trained on English and French only did as well in the other four languages: 3.6 to 4.0 shared boxes of 8.
@@ -238,7 +238,7 @@ What is left at the end is often a person. The last box says who it is about in 
 | only the first | The pilot was forced to make a crash landing. |
 | only the second | There weren't many cars on the road. |
 
-This is one of eight pairs, and there is no objective score for it. What is lost when only the numbers of the boxes are kept can be measured. With 8,192 boxes, a Python function finds its own description among 2,048 in 58% of the cases with the strengths, and in 52% without them.
+This is one of eight pairs, and there is no objective score for it. How much stays when only the numbers of the boxes are kept can be measured. With 8,192 boxes, a Python function finds its own description among 2,048 in 58% of the cases with the strengths, and still in 52% without them.
 
 ### 4.5 A memory that recalls a story from another language
 
@@ -256,7 +256,7 @@ If four stories were recalled at random, the right one would be among them in 8%
 
 In a second version, the part of the point that says who the sentence is about was removed first. The right story was then recalled in 96%, 96% and 83%. In this version, the boxes that connect *I am going to pick up the hot pan* with the burned hand were opened. They are about heat, fire and cooking, and they are the same three for the three languages. *I am going to pick up the cold pan* recalled the English stories about icy stairs and thin ice, because it shares a box about cold with them. Nobody had put hot or cold into the system. This is associative recall: one thing in common brings back the whole event.
 
-Other recalled stories share only a sound with the situation. One box holds *pantry*, *pancakes* and *Paname*.
+Other recalled stories share only some letters with the situation. One box holds *pantry*, *pancakes* and *Paname* (a French nickname for Paris).
 
 ### 4.6 Technical vocabularies
 
@@ -268,9 +268,9 @@ The boxes were also tried on the descriptions of 4,310 fields of Cursor on Targe
 | the words of the description | 57% |
 | sets of boxes, for five kinds of boxes | 41 to 56% |
 
-For single fields, sets of boxes are not better than plain words, and mostly worse. Many boxes hold one word and not one thing: the *pitch* of an aircraft is together with a sales pitch and the pitch of a tent.
+For single fields, the point itself works best, and sets of boxes do mostly worse than plain words. The boxes also show why. Many of them hold one word and not one thing: the *pitch* of an aircraft is together with a sales pitch and the pitch of a tent.
 
-For whole structures the result is the other way round. OCCID is an ontology for drones and command systems that the author wrote by hand. For 14 of its models, the matching messages in MAVLink and MSP were written down first. That makes 25 questions:
+For whole structures it is the other way round, and the boxes do much better than the words. [OCCID](https://github.com/xznhj8129/occid) is an ontology for drones and command systems that the author wrote by hand. For 14 of its models, the matching messages in MAVLink and MSP were written down first. That makes 25 questions:
 
 | How a model is represented | The right message is the closest | In the first three |
 |---|---|---|
@@ -287,23 +287,21 @@ For whole structures the result is the other way round. OCCID is an ontology for
 | Blur a point by averaging it with its neighbours, to go from a narrow concept to a broad one | less precise, and not broader |
 | Ask whether one thing is a kind of another | at the level of chance on four known doubtful cases. The model sees what is near, and not what something is |
 | Read code without its names | with every name replaced, a function finds its description in 3% of the cases instead of 68%. The model reads the names |
-| A model that is 20 times smaller and learns to copy the reader | 16 times faster, but one box in three is wrong |
+| A model that is 20 times smaller and learns to copy the reader | 16 times faster, and two boxes in three are right |
 | Take the person out of a sentence before it is stored | it can be separated, also in languages that were not used to learn it, but it did not help the recall |
 
 [`EXPERIMENTS.md`](EXPERIMENTS.md) has the other experiments and their numbers.
 
 ## 6. Limitations
 
-- **The meaning comes from the embedding model.** It has read text in many languages, and its authors also trained it on pairs of translations [18]. The boxes make a part of what it knows separate and countable. They do not discover it.
-- **The second reader has learned from pictures with texts.** That a photo of a horse and a sentence about a horse are close together is its work. The boxes were not trained on photos, but the reader was.
-- **The judge is not neutral.** It was trained on translations, and some of them are from Tatoeba [20]. All sets of boxes had the same judge, so the comparison with random directions is fair, but the absolute value is not independent.
-- **The boxes are not unique.** When the training starts from other sentences, 34 to 35% of the boxes come back with more than half of the same sentences. So a single box is not a fixed unit of thought, and its number has no meaning.
+- **The meaning comes from the embedding model.** It has read text in many languages, and its authors also trained it on pairs of translations [18]. The boxes make a part of what it knows separate and countable. They do not add meaning. They find where it can be cut. The same holds for photos: the second reader had already learned to put a photo of a horse near a sentence about a horse.
+- **The judge may have seen some of the sentences before.** It was trained on translations, and some of them are from Tatoeba [20], like ours. So the 72% may be too high. The random boxes had the same judge and got 12%, so the difference between them still counts.
+- **The boxes are not unique.** When the training starts from other sentences, 34 to 35% of the boxes come back, by a strict count. A box counts as the same when the sentences that both have are more than half of all the sentences in the two. A box that was split into two can count as lost. So the cuts change from one training to the next, and the number of a box has no meaning. Whether the same meanings can still be built from the other boxes is an open question.
 - **Spelling and names come through.** There are boxes for the name *Tom*, for the letter *x*, and for words that begin with *pan*.
-- **The data are simple.** Tatoeba has short sentences about daily life, and *Tom* is in many of them. A large part of its languages are European. Latin did not work, because the reader hardly knows it.
 - **Some tests are small, and some were written by an AI.** The 48 stories, their translations into Russian and Mandarin, and the right answers for the 14 models of OCCID were written by Claude. The translations were not checked by a speaker of these languages.
-- **Most experiments were run once.** Only the values in section 4.1 have several random starts.
+- **Few random starts.** Only the values in section 4.1 have several. Many of the other experiments were run a second time, after a mistake in the input was corrected, and the results stayed within about 5 points.
 - **No comparison with other methods.** The results on technical vocabularies were not compared with existing systems for schema matching.
-- **It was made in one day,** 31 December 2026, and nobody else has reproduced it.
+- **Who did what to whom is still open.** A set of boxes has no order and no roles. Whether *The dog bit the man* and *The man bit the dog* get different boxes was not tested.
 
 ## 7. Reproducing the results
 
@@ -342,13 +340,12 @@ Box 261 is in both. In Python, `encode(texts)` gives the same as a tensor.
 | 4.3 | `levels/everyday.py`, `levels/somebody.py` | the French files of Tatoeba |
 | 4.4 | `depth/run.py`, `levels/run.py` | long texts and Python files, WordNet |
 | 4.5 | `who/run.py` | the engine of the companion work |
-| 4.6 | `protocols/igor.py`, `through.py`, `occid.py` | the message definitions of MAVLink, the MSP reference of INAV, the public schemas of Cursor on Target, and OCCID |
+| 4.6 | `protocols/igor.py`, `through.py`, `occid.py` | the message definitions of MAVLink, the MSP reference of INAV, the public schemas of Cursor on Target, and [the schemas of OCCID](https://github.com/xznhj8129/occid/tree/e19f1607193a23822fbf7e70a832d6f888233bd6/lib/schema/core) |
 
 `data/` is not in the repository. What was read once is kept there, and is not read again. Small differences between two runs are normal, because the training on a graphics card is not fully deterministic. The numbers of the boxes, such as 1668, can then be different too.
 
 **These cannot be reproduced from this repository alone**
 - Section 4.5 needs the engine, which is not public yet.
-- The part about OCCID needs its schemas, which are not public yet.
 - `depth/run.py` was run on private documents and on the standard library of Python.
 
 ## 8. Repository structure

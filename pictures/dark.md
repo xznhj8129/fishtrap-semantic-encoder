@@ -1,6 +1,6 @@
 # Boxes that no photo lights up
 
-The boxes were raised on sentences in six languages. Then 2,000 photos went through them. These 128 boxes have at least 10 sentences in each language, and no photo. Only English and French are shown. Number 485 is *not yet*.
+The boxes were trained on sentences in six languages. Then 2,000 photos went through them. These 128 boxes have at least 10 sentences in each language, and no photo. Only English and French are shown. Number 485 is *not yet*.
 
 The sentences are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 

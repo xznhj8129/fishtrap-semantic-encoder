@@ -32,7 +32,7 @@ The rest are experiments with it, or on the way to it:
 | | The question | Main program |
 |---|---|---|
 | [`sentences/`](sentences) | What comes out for everyday sentences? | `everyday.py` |
-| [`protocols/`](protocols) | What are CoT, MSP and MAVLink talking about? This has the same reader and the same step, and goes around the boxes. `through.py` sends them through the boxes | `universe.py` |
+| [`protocols/`](protocols) | What are CoT, MSP and MAVLink talking about? This uses the same reader and the same step, but not the boxes. `through.py` sends them through the boxes | `universe.py` |
 | [`depth/`](depth) | How deep does it go, from a whole file down to one word, for long texts and for code? | `run.py` |
 | [`levels/`](levels) | The same text with fewer boxes, and what two texts share, as a place on the map again | `run.py` |
 | [`languages/`](languages) | Is a box the same thing in six languages? | `run.py` |
@@ -116,7 +116,7 @@ A box is shown by the sentences that are the most in it. For these two:
 | `protocols/universe.py` | grows things and objects out of all three | [`universe.md`](protocols/universe.md) |
 | `protocols/through.py` | sends every field through the boxes, and opens the ones that all three share | |
 | `protocols/occid.py`, `doubt.py` | compares the core of OCCID with the protocols, and with itself | |
-| `levels/squint.py` | the same questions, asked less and less sharp | |
+| `levels/squint.py` | the same questions, with less and less detail | |
 
 The head of each program has its commands. `cauldron.py` and `universe.py` have a second reader next to the first one, the model mpnet: the two together are right more often than each of them alone. Everything in `protocols/` also needs the protocols themselves:
 
@@ -124,14 +124,14 @@ The head of each program has its commands. `cauldron.py` and `universe.py` have 
 |---|---|---|
 | MSP | the [reference of INAV](https://github.com/iNavFlight/inav/tree/master/docs/development/msp), which frogmane wrote | `fields.py`, `MSP` |
 | MAVLink | the [message definitions](https://github.com/mavlink/mavlink/tree/master/message_definitions/v1.0) | `fields.py`, `MAVLINK` |
-| OCCID | the schemas of its core, in the same repository as CoT | `occid.py`, `CORE` |
-| CoT | the public schemas of MITRE, which are public | `cauldron.py`, `COT` |
+| OCCID | [the schemas of its core](https://github.com/xznhj8129/occid/tree/e19f1607193a23822fbf7e70a832d6f888233bd6/lib/schema/core) | `occid.py`, `CORE` |
+| CoT | the public schemas of MITRE | `cauldron.py`, `COT` |
 
 ## Results
 
 ### A sentence is more than its words
 
-There are 120 small troubles, such as *"There's a wasp buzzing around the room"*. Each one is told again in other words, by another model. Is the right one found, in the first three?
+There are 120 sentences about small problems, such as *"There's a wasp buzzing around the room"*. Each one is told again in other words, by another model. Is the right one found, in the first three?
 
 | How it looks | Found |
 |---|---|
@@ -144,7 +144,7 @@ Opening the words again and again does not help. Every word ends in the same few
 
 ### One box, six languages
 
-New boxes were raised on English, French, German, Spanish, Russian and Mandarin together, 15,000 sentences of each (`languages/run.py`). Nobody said which ones are translations of each other. For 72% of the boxes, another model that gets five English sentences of a box, and five of the same box in another language, picks the same box out of about 1,760. For boxes that learned nothing, it is 12% (`languages/controls.py`). This is box 835:
+New boxes were trained on English, French, German, Spanish, Russian and Mandarin together, 15,000 sentences of each (`languages/run.py`). Nobody said which ones are translations of each other. For 72% of the boxes, another model that gets five English sentences of a box, and five of the same box in another language, picks the same box out of about 1,760. For boxes that learned nothing, it is 12% (`languages/controls.py`). This is box 835:
 
 | | |
 |---|---|
@@ -159,7 +159,7 @@ More of them are in [`boxes.txt`](languages/boxes.txt). The boxes of the encoder
 
 ### Photos, and what no photo shows
 
-Another reader puts sentences and pictures on one map. New boxes were raised on sentences only, in six languages. Then 2,000 photos of COCO went through them.
+Another reader puts sentences and pictures on one map. New boxes were trained on sentences only, in six languages. Then 2,000 photos of COCO went through them.
 
 | Boxes in common, of 8 | Trained | Random directions |
 |---|---|---|
@@ -196,14 +196,14 @@ The same test, with one reader and only the line that describes the field:
 |---|---|---|
 | only the words of the description, no encoder | 57% | 75% |
 | the place on the map | **69%** | 87% |
-| boxes raised on everyday sentences, only which ones | 49% | 66% |
-| boxes raised on documents and code too, only which ones | 46% | 63% |
+| boxes trained on everyday sentences, only which ones | 49% | 66% |
+| boxes trained on documents and code too, only which ones | 46% | 63% |
 
-The boxes do worse than plain words. Many of them are only one word: the *pitch* of a plane is with a sales pitch and a tent, and a radio *band* with a music band. Others hold one thing: the field *callsign* is with *Do you have a call sign?* The place on the map knows more than the words, and the cutter loses that.
+The boxes do worse than plain words. Many of them are only one word: the *pitch* of a plane is with a sales pitch and a tent, and a radio *band* with a music band. Others hold one thing: the field *callsign* is with *Do you have a call sign?* The place on the map knows more than the words, and that is lost when it is cut into boxes.
 
 ### A whole thing, and concepts that were written by hand
 
-OCCID is an ontology that frogmane wrote by hand. Each of its models is a name, a description and the names of its fields. Does a model find the message of MAVLink and of MSP that is about the same? There are 25 questions, and the right answers were written down before it was run.
+[OCCID](https://github.com/xznhj8129/occid) is an ontology that frogmane wrote by hand. Each of its models is a name, a description and the names of its fields. Does a model find the message of MAVLink and of MSP that is about the same? There are 25 questions, and the right answers were written down before it was run.
 
 | | First | In the first three |
 |---|---|---|
@@ -242,18 +242,18 @@ Nobody has to tell him that a story is bad. From 16 times that he was hurt himse
 
 What did not work:
 
-- **New boxes that are raised on pairs,** so that the boxes of one sentence must build the same sentence in other words or in French. They are better at French (92% instead of 87%), and worse for the drones (50% instead of 60%).
-- **Squinting:** blurred places, or fewer boxes, do not help to go from a narrow word to a broad one. All steps together are a little better than the sharp one alone: 72% instead of 64%, which is two questions.
+- **New boxes that are trained on pairs,** so that the boxes of one sentence must build the same sentence in other words or in French. They are better at French (92% instead of 87%), and worse for the fields of the drone protocols (50% instead of 60%).
+- **Less detail:** blurred places, or fewer boxes, do not help to go from a narrow word to a broad one. All steps together are a little better than full detail alone: 72% instead of 64%, which is two questions.
 - **Doubting a parent:** the machine cannot tell whether one thing really is a kind of another. It only sees what is near.
 
 ### How deep it goes
 
 Any file can be cut up: `chips` in `encoder.py` goes from the whole file down to one word, for text and for Python.
 
-- The thread holds down to one line or one sentence. Of 6,906 functions, the right one is found first for 20% of the lines. From a single name, it is 3%.
+- It still works for one line or one sentence. Of 6,906 functions, the right one is found first for 20% of the lines. From a single name, it is 3%.
 - A function and the sentence that explains it find each other in 68% of 2,048 cases. With every name in the code scrambled, it is 3%. So the encoder reads the names, and not what the code does.
-- The boxes come from everyday sentences, and miss 76 to 86% of code. When they are raised on code and documents too, they miss about 27% of functions that they never met.
-- Without any limit, every chip takes about 1,520 of the 2,048 boxes, and two that have nothing to do with each other share nearly all of them. The limit is what lets a box say no. More boxes to choose from help more than more boxes for each chip.
+- The boxes come from everyday sentences, and miss 76 to 86% of code. When they are trained on code and documents too, they miss about 27% of functions that they never met.
+- Without any limit, every piece takes about 1,520 of the 2,048 boxes, and two that have nothing to do with each other share nearly all of them. The limit is what lets a box say no. More boxes to choose from help more than more boxes for each piece.
 
 ### Less detail, and what two sentences share
 
@@ -283,19 +283,17 @@ One object holds aircraft and ships together: a callsign, an address, a course, 
 
 ### What does not stay the same
 
-Only one box in three comes back with mostly the same sentences when the boxes are raised again from other random sentences. So a box is not a fixed thing of the world, and its number means nothing.
+Only one box in three comes back with mostly the same sentences when the boxes are trained again from other random sentences. So a box is not a fixed thing of the world, and its number means nothing.
 
-On 31 December, every text was read with the letters `<|endoftext|>` after it, by mistake. Everything was read and raised again without them, and the results stayed the same, 5 more or less. The first numbers are still at the top of each script.
+On 31 December, every text was read with the letters `<|endoftext|>` after it, by mistake. Everything was read and trained again without them, and the results stayed the same, within about 5 points. The first numbers are still at the top of each script.
 
 ## Limits
 
-- **Many results are wrong.** Nobody has checked the lists. In the first version of the list, about 8 of the first 34 objects made no sense.
-- **It knows no good or bad.** One box collects *I was bitten* and *I was hit*, but nothing hurts in it. That has to come from somebody who lived it.
+- **The lists in `protocols/` have mistakes, and nobody has checked them all.** In the first version of the list of objects, about 8 of the first 34 objects made no sense.
 - **A place on the map is not a list.** With always 8 boxes, something new pushes something old out. The number of boxes can be free, and then 24% of the old ones are still lost, instead of 32%.
 - **It does not know *relative to what*.** Altitude above the sea and altitude above the ellipsoid are often mixed up.
-- ***Sure* in `cauldron.py` is not a probability.** It says how many wrong answers are further away. To learn that, the right answer was taken away, and the best one that was left counted as wrong. But that one can be the towel that does the job of the mitt.
+- ***Sure* in `cauldron.py` is not a probability.** It says how many wrong answers are further away. To learn that, the right answer was taken away, and the best one that was left counted as wrong. But that one can also be right, as a towel can do the job of an oven mitt.
 - **The tests are small,** and many of the answers and test sentences were written by Claude. What the source code of INAV says and what comes out with everything mixed up are the only judges that have no opinion.
-- **It is hardly connected to the engine.** Only in `who/` does the engine work with the boxes.
 
 Not tried yet: one protocol as a witness for the other two, and what can be worked out from other fields.
 
@@ -312,15 +310,15 @@ The numbers in this README come from the main programs and from these scripts. S
 | Can a sentence be written as ordinary words? | `marks2` | yes. 40 words for each sentence, and the engine keeps 13 of 120 troubles, with the right one in 90% |
 | What if every word is opened, again and again? | `open` | everything ends in the same pairs of opposites |
 | What is the right token for a memory? | `encoder.py` | boxes with no names |
-| What is inside a box, and above it? | `everyday` | two heaps for everything: *you and me talking*, and *the world out there* |
+| What is inside a box, and above it? | `everyday` | two large groups: *you and me talking*, and *the world out there* |
 | Does *who* come out in front? | `who` | yes, and so does *yesterday* |
 
 **`decoder/`**
 
 | Question | Scripts | What came out |
 |---|---|---|
-| Can a model be asked? | `rid` `ask` `smash` `chain` | 11 of 21 riddles, and 14 when two models are added. It can say what came and what went between two sentences, and about half of that is rubbish |
-| What if the tokenizer is unplugged? | `enc` `fork` `lab` `mad` | Qwen understands a whole sentence that is given as one single word. The text and then its place: 67%. The text alone: 45% |
+| Can a model be asked? | `rid` `ask` `smash` `chain` | 11 of 21 riddles, and 14 when two models are added. It can say what came and what went between two sentences, and about half of that is wrong |
+| What if the model gets a place on the map, and no tokens? | `enc` `fork` `lab` `mad` | Qwen understands a whole sentence that is given as one single word. The text and then its place: 67%. The text alone: 45% |
 
 **`protocols/`**
 

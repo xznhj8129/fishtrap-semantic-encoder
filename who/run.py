@@ -82,7 +82,7 @@ sys.path.insert(0, str(HERE.parent))
 import encoder
 from encoder import CARD, Boxes, normalize, points, torch
 
-ENGINE = HERE.parents[1] / "semantic-associative-agency/lean/.lake/build/bin/association"
+ENGINE = HERE.parents[1] / "lean/.lake/build/bin/association"
 PEOPLE = {"I": ("I", "me", "my", "mine", "myself"), "he": ("He", "him", "his", "his", "himself"), "she": ("She", "her", "her", "hers", "herself"),
           "you": ("You", "you", "your", "yours", "yourself"), "we": ("We", "us", "our", "ours", "ourselves"), "they": ("They", "them", "their", "theirs", "themselves")}
 SAME_VERB = r"I (had|could|couldn't|can|can't|didn't|did|would|wouldn't|will|won't|should|must|might|never|lost|went|saw|got|found|took|made|came|ate|felt|thought|said|told|gave|left|bought|knew|heard|met|wanted|tried|used)\b"
