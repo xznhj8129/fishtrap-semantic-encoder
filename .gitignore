@@ -1,0 +1,8 @@
+__pycache__/
+
+# Points, boxes and downloaded data. The programs make them again, or say where to get them
+*.pt
+data/
+
+# It compares the code with private texts
+purpose/

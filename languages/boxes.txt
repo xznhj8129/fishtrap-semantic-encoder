@@ -1,0 +1,248 @@
+same boxes of 8, for a sentence and its translation: the old ones, the new ones, and the new ones for two that do not belong together
+   English and French    3.6   3.8   0.07      the strongest box is the same in 52%
+   English and German    3.9   3.9   0.07      the strongest box is the same in 52%
+   English and Spanish   4.0   4.0   0.06      the strongest box is the same in 56%
+   English and Russian   3.6   3.6   0.09      the strongest box is the same in 47%
+   English and Mandarin  3.9   3.7   0.06      the strongest box is the same in 52%
+
+1761 of 2,048 boxes have 5 sentences or more in each of the six languages. 31 boxes are in one language only
+
+box 1844
+   English   I know that I have to do that while I'm in Australia. | I was traveling in Australia.
+   French    J'ai besoin que tu sois en Australie. | Est-il vrai que vous avez vécu autrefois en Australie ?
+   German    Ihr werdet von Australien begeistert sein. | Ich verirrte mich in Australien.
+   Spanish   Pensé que todavía estabas en Australia. | Me divertí en Australia.
+   Russian   Ты уже был в Австралии? | Я всю жизнь живу в Австралии.
+   Mandarin  我们想回澳大利亚。 | 我想去澳大利亞生活。
+
+box 1371
+   English   I need to ask you about Tom. | Are you in touch with Tom?
+   French    Il y a quelqu'un avec Tom. | Voulez-vous que j'en parle à Tom ?
+   German    Langsam haßt uns Tom. | Wir wissen, dass Tom uns angelogen hat.
+   Spanish   Vayan a encontrar a Tom. | Me alegra que a Tom le haya gustado.
+   Russian   Я знал, что Том этого не сделает. | Я знаю, что Том не глуп.
+   Mandarin  我觉得Tom人很好。 | 你現在沒有辦法幫Tom。
+
+box 987
+   English   I go to the same school that you do. | She asked about my school.
+   French    Allez-vous à pied à l'école ? | L'école n'est pas faite pour moi.
+   German    Schule ist doof. | War deine Schule groß?
+   Spanish   Dijeron que estaban en la escuela. | Fue en la escuela.
+   Russian   Я вчера ходила в школу. | Ему нравится её школа.
+   Mandarin  我去學校。 | 你在哪个学校上学？
+
+box 835
+   English   Thank you very much for everything. | I'd like to thank you for everything you've done for us.
+   French    Je vous remercie beaucoup. | Merci pour ce que tu as fait.
+   German    Ich muss dir danken. | Ich bin sehr dankbar dafür.
+   Spanish   Gracias por el esfuerzo. | Una vez más gracias por todo.
+   Russian   Спасибо ему. | Спасибо вам за гостеприимство.
+   Mandarin  你应该感谢他。 | 我想感谢他。
+
+box 590
+   English   My mother was watching it. | Talk to your mother.
+   French    Votre mère est malade. | Sa mère était chanteuse.
+   German    Deine Mutter würde das nicht gutheißen. | Meine Mutter mochte mich nie.
+   Spanish   Tu madre me quiere. | Mi madre se levanta temprano cada mañana.
+   Russian   Я боюсь своей матери. | Тебе нужно было слушать свою маму.
+   Mandarin  我的母亲疯了。 | 我母亲好点了。
+
+box 718
+   English   You just have to help them. | You said you'd help him.
+   French    Vous êtes supposé l'aider. | Vous l'avez aidé.
+   German    Ihr helft uns auch. | Ich helfe ihr.
+   Spanish   Las ayudé. | Te ayudo.
+   Russian   Я собираюсь им помочь. | Я только хочу им помочь.
+   Mandarin  我也幫忙了。 | 我去帮助他们。
+
+box 191
+   English   My head is hurting a lot. | My head is swelling.
+   French    Pourquoi fais-tu cette tête ? | Je veux sa tête sur un plateau.
+   German    Der Kopf macht mehr als wir denken. | Er kratzte sich am Kopf.
+   Spanish   ¿Le duele la cabeza? | Es increíble el tamaño de su cabeza.
+   Russian   У меня голова прошла. | Он опустил голову.
+   Mandarin  算我头上。 | 汤姆的头怎么了？
+
+box 1944
+   English   I've been watching baseball. | It's fun to play baseball.
+   French    Je joue au baseball. | J'aime jouer au baseball.
+   German    Magst du Baseball nicht? | Sie sind Baseballspieler.
+   Spanish   Es jugador de béisbol. | No le gusta mucho el béisbol.
+   Russian   Он завтра будет играть в бейсбол. | У нас сильная бейсбольная команда.
+   Mandarin  棒球怎麼樣呢？ | 我喜歡打棒球。
+
+box 395
+   English   I worked at the hospital. | He is in the hospital at present.
+   French    Travaillez-vous à l'hôpital ? | Il y a un hôpital dans les environs.
+   German    Ich bin jetzt im Krankenhaus. | Ich arbeite im Krankenhaus.
+   Spanish   Tom condujo al hospital. | El hospital quiere enfermeras que cuiden de sus pacientes.
+   Russian   Он хочет работать в больнице. | Они хотят работать в больнице.
+   Mandarin  我在醫院打給她。 | 我昨天去了醫院。
+
+box 2036
+   English   He's stupid. | I was blindly following some other idiot then. In hindsight, it's pretty dumb.
+   French    Je suis stupide. | C'est stupide.
+   German    Lass ihn doch, wenn er so dumm ist. | Ich stellte mich dumm.
+   Spanish   Cualquiera que haya hecho esta estupidez es un perfecto idiota. | Eso fue estúpido.
+   Russian   Ты совсем глупый? | Том считает нас очень глупыми.
+   Mandarin  那就是傻。 | 你真傻。
+
+box 1841
+   English   I hear you, Tom. | I thought I heard something outside.
+   French    J'ai entendu parler de vous. | Il a entendu un bruit.
+   German    Er hörte nicht auf sein Herz. | Was werde ich hören?
+   Spanish   «He oído algo.» «Imposible, no hay nadie en casa.» | ¿Qué oísteis?
+   Russian   Я слышал, у тебя проблемы. | Я слышал о вас с ней.
+   Mandarin  我聽見他下樓的聲音。 | 她一來這裡就聽到了。
+
+box 1689
+   English   I'm buying a refrigerator. | Rodrigo opened the refrigerator and quickly grabbed what he wanted.
+   French    Il y a un lézard sous le réfrigérateur. | Voici notre réfrigérateur.
+   German    Der Kühlschrank ist offen. | Tom holt den Fruchtsaft aus dem Kühlschrank.
+   Spanish   Hay algunas sobras en el frigo. | No quedaba nada en el refrigerador.
+   Russian   В ней один холодильник. | Надо не забыть убрать её в холодильник.
+   Mandarin  冰箱開著。 | 他们卖了冰箱。
+
+box 857
+   English   It's very difficult to know oneself. | We have the place to ourselves.
+   French    Il ment à lui-même. | On ne peut s'infliger ça à soi-même.
+   German    Sprechen Sie für sich selbst. | Vor allem ist es notwendig, das Selbst zu bereichern.
+   Spanish   Le recuerda que se ama a sí misma. | Me castigo a mí mismo.
+   Russian   Он винил себя. | Ты любишь себя?
+   Mandarin  我对自己说话。 | 你永远都不能太自我。
+
+box 1553
+   English   When will we know the results? | I'm waiting for the results now.
+   French    J'attends les résultats. | Nous devons garder les résultats pour jeudi.
+   German    Welche Resultate erwartest du? | Wir haben die Ergebnisse noch nicht.
+   Spanish   Los resultados eran negativos. | No importa cómo lo hagas, los resultados serán los mismos.
+   Russian   Как посмотреть результаты? | Меня пугают результаты.
+   Mandarin  他迫不及待地想要知道结果。 | 不管你怎么做，结果都一样。
+
+box 1791
+   English   The post office is closed today. | Have you been having problems with your email?
+   French    Je veux que tu te rendes à la poste. | Je vais à la poste pour acheter des timbres.
+   German    Geld nicht mit der Post verschicken! | Erkläre mir bitte den Weg zur Post.
+   Spanish   Mándeme la cantidad por giro postal. | Pregunta en correos cuál es nuestro nuevo código postal.
+   Russian   Я должен проверить свой почтовый ящик. | Почта должна прийти сегодня.
+   Mandarin  别去邮局。 | 这邮递员有些可爱。
+
+box 1933
+   English   "I've got a lot of friends." "That's because you're a drug dealer." | She sells drugs at concerts.
+   French    Je vends de la drogue. | C'est une trafiquante de drogue.
+   German    Was redest du da? Bist du auf Drogen? | Er ist drogenabhängig.
+   Spanish   Nunca has usado drogas. | Le echaron del equipo porque había tomado drogas.
+   Russian   Ты с самого рождения сидишь на наркоте. | Я умолял его бросить наркотики.
+   Mandarin  他是个吸毒男。 | 在美國，吸毒成癮者的數量從未像今天這樣多。
+
+box 1450
+   English   I'm at the mall. | Is the store open?
+   French    Elles font du shopping dans des magasins d'occasion. | Quel grand magasin !
+   German    Alle Geschäfte haben geschlossen. | In diesem Laden gibt es viele schöne Sachen.
+   Spanish   He ido al supermercado. | Él me enseñó cómo llegar a la tienda.
+   Russian   Давай сходим по магазинам, вдруг тебе чего приглянется. | Помните тот магазин?
+   Mandarin  我們有一個大超市。 | 你去过超市了吗？
+
+box 288
+   English   I want a friend. | I want to see that.
+   French    Je veux travailler. | Je veux que cela dure.
+   German    Ich möchte einen Papagei haben. | Ich möchte eine Flasche Coca-Cola.
+   Spanish   Quiero echar panza. | Quiero una de esas.
+   Russian   Я хочу скопить большую сумму. | Я хочу виски.
+   Mandarin  我想要馬鈴薯。 | 我想要另一個。
+
+box 1668
+   English   Tom and I haven't done that yet. | They said that they haven't done that yet.
+   French    Ils n’ont pas encore pris de décision. | Tu n'as pas encore mâché l'œuf.
+   German    Ich habe noch nicht geheiratet. | Ich bin noch nicht mit dir fertig.
+   Spanish   No, aún no lo he escrito. | Aún no lo creo.
+   Russian   Я пока ещё не принял решение​​. | Эти яблоки еще не созрели.
+   Mandarin  湯姆還沒決定。 | 我们什么都还没有跟汤姆说。
+
+box 1686
+   English   I met Tom at university. | He has gotten into a good college.
+   French    Je suis à l'université. | Tu as trouvé ce que tu voulais à l'université.
+   German    Die kenne ich seit der Uni. | An welcher Universität studieren Sie?
+   Spanish   Esa universidad era mi primera alternativa. | Ella es universitaria.
+   Russian   Они исключили Вас из университета. | Какого чёрта она, которая всегда ревностно занималась, бросила университет?
+   Mandarin  我在这所大学学习。 | 她被哈佛大學錄取了。
+
+box 794
+   English   I have never been a smoker. | Tom smoked a packet of cigarettes while waiting for the store to open.
+   French    Tu empestes le tabac. | Qu'aucune femme ne fume, quelle qu'elle soit. De même pour tout homme, quelqu'il soit.
+   German    Sie kauft Zigaretten. | Die Zigarette ist ein Schnuller für Erwachsene.
+   Spanish   Siempre llego a casa con la ropa apestando a tabaco a pesar de que yo soy el único de la panda que no fuma. | Apestas a humo de cigarrillo.
+   Russian   Я ещё не докурил сигару. | Потушите сигареты!
+   Mandarin  你不该吸烟。 | 你最好把烟戒掉。
+
+box 370
+   English   I am learning to play the guitar now. | Be sure to bring your guitar.
+   French    Une amie va jouer de la guitare avec moi. | Je n'ai pas acheté de guitare.
+   German    Ich möchte diese Gitarre haben. | Unser Gitarrist starb an Leberversagen.
+   Spanish   Él toca bien la guitarra. | Él puede tocar la guitarra.
+   Russian   Я хочу гитару. | Я у тебя в офисе гитару оставил.
+   Mandarin  肯有一把吉他。 | 他非常擅長吉他。
+
+box 1136
+   English   Search for him. | I looked for them.
+   French    Il a cherché après moi et il m’a trouvé. | Je le trouvai.
+   German    Hier wirst du nicht finden, wonach du suchst. | Um die Kinder zu finden, suchte der Rettungshelfer die Region ab.
+   Spanish   Pienso que lo encontrarás. | Te busqué.
+   Russian   Кто ищет, тот найдет. | Продолжай искать.
+   Mandarin  这不是我找的。 | 请帮我找到他。
+
+box 1823
+   English   I danced. | Some of them danced.
+   French    As-tu envie de danser ? | J'aimerais danser.
+   German    Ich tanze auch gern. | Ich kann nicht einmal tanzen.
+   Spanish   ¿Te gusta bailar? | ¡Gracias por bailar conmigo!
+   Russian   Не заставляйте меня танцевать. | Аой хорошо танцует.
+   Mandarin  你隨時都可以跳舞。 | 很遺憾你不會跳舞。
+
+box 816
+   English   Tom flew on a plane for the first time in his life. | The airplane takes off in one hour.
+   French    L'avion est prêt pour le décollage. | L'hélicoptère a décollé.
+   German    Ich habe Flugangst. | Ihr Flugzeug hebt bald ab.
+   Spanish   El avión está listo para despegar. | Los aviones se elevaron a gran altura.
+   Russian   Самолёт летит высоко-высоко. | Ты когда-нибудь летал на вертолёте?
+   Mandarin  我生平第一次坐了飞机。 | 他们的飞机马上就要起飞了。
+
+box 287
+   English   You need to protect yourself. | Is Tom protecting someone?
+   French    On va te protéger. | Vous les protègerez.
+   German    Eure Aufgabe ist es, unser Land zu verteidigen. | Ich wollte euch nur beschützen.
+   Spanish   Podemos protegerlo. | Eres el único que puede protegerlas.
+   Russian   Нам нужно её защитить. | Друзья будут меня защищать.
+   Mandarin  我們怎麼保護自己？ | 汤姆得保护自己。
+
+box 621
+   English   I'm looking for one of my brothers. | I have one elder brother and a younger sister.
+   French    Est-ce que ce sont tes frères ? | J'ai un frère de ton âge.
+   German    Mein Bruder befasst sich mit Ahnenforschung. | Ich beneide meine Schwester einzig dafür, dass sie keine Schwester hat wie ich, sondern einen Bruder wie mich.
+   Spanish   No conoce a mi hermano. | Yo tengo una hermana.
+   Russian   Я недавно видел твоего брата. | Следи за братом.
+   Mandarin  我有个哥哥。 | 他的弟弟總是在看電視。
+
+box 419
+   English   I'm looking for happiness. | If you want to be happy, make somebody else happy.
+   French    Je ne vais plus jamais être heureux. | Je me demande si vous êtes vraiment heureux.
+   German    Alle werden glücklich sein. | Er ist sich seines Glücks nicht bewusst.
+   Spanish   Si quieres ser feliz, selo. | La felicidad no puede comprar el dinero.
+   Russian   Не понимаешь ты своего счастья. | Попытайте счастья.
+   Mandarin  我很幸福。 | 幸福是买不到的。
+
+box 727
+   English   I brought a bottle of wine. | He slurped his wine.
+   French    Je n'ai pas bu de vin. | Tout ce que je veux, c'est m'asseoir ici et boire cette bouteille de vin avec toi.
+   German    Wer den Wein getrunken, der trinke auch die Hefe. | Wein trinken, Wein bezahlen.
+   Spanish   Tienes vino. | Ellos se han bebido dos botellas de vino.
+   Russian   Давно он вино пьёт? | Вам нравится вино?
+   Mandarin  啤酒和葡萄酒我都喜欢喝。 | 他们喝了两瓶酒。
+
+box 1422
+   English   It's time to eat now. | I'm still eating.
+   French    Finis d'abord de manger. | Tout le monde mangea la même chose.
+   German    Danke, ich kann nicht mehr essen. | Dein Essen ist hier.
+   Spanish   Dejé parte de la comida sin comer. | Estoy demasiado emocionado para comer algo.
+   Russian   Ешьте, ничего другого всё равно нет. | Так хочется съесть чего-то.
+   Mandarin  她是怎么吃饭的呀！ | 该吃饭了。
