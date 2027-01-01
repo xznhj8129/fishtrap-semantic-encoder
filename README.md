@@ -106,7 +106,7 @@ $$
 
 Each row of $D$ is a direction of length 1 on the map, and is one box. The boxes start as random sentences. They are trained with Adam, with a learning rate of 0.001, for 4,000 steps of 1,024 sentences. A box that no sentence has used for 200 steps is moved to something that is still missing. Training takes about one minute on a consumer graphics card.
 
-**Sets.** The set of a text contains the numbers of its boxes, $S(t)=\{\,j: a_j>0\,\}$. How strong they are is left out. What two texts share is $S(t)\cap S(t')$, and what only the first one has is $S(t)\setminus S(t')$.
+**Sets.** The set of a text contains the numbers of its boxes, $S(t)=\lbrace j: a_j>0 \rbrace$. How strong they are is left out. What two texts share is $S(t)\cap S(t')$, and what only the first one has is $S(t)\setminus S(t')$.
 
 **Data.** The sentences are from Tatoeba [19], a collection of everyday sentences that volunteers write and translate.
 
