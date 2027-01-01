@@ -101,7 +101,7 @@ $$
 **Cutter.** This is a sparse autoencoder that keeps the best $k=8$ of 2,048 features. It is the only part that is trained. It has 4.2 million parameters.
 
 $$
-a=\operatorname{TopK}_8\big(\operatorname{ReLU}(Wx+b)\big)\qquad\hat x=D^{\mathsf T}a\qquad\mathcal L=\lVert x-\hat x\rVert^2
+a=\mathrm{TopK}_8\big(\mathrm{ReLU}(Wx+b)\big)\qquad\hat x=D^{\mathsf T}a\qquad\mathcal L=\lVert x-\hat x\rVert^2
 $$
 
 Each row of $D$ is a direction of length 1 on the map, and is one box. The boxes start as random sentences. They are trained with Adam, with a learning rate of 0.001, for 4,000 steps of 1,024 sentences. A box that no sentence has used for 200 steps is moved to something that is still missing. Training takes about one minute on a consumer graphics card.
